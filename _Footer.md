@@ -1,1 +1,1 @@
-Area Extract Snapshot · QGIS plugin · GPL v2 or later · [Report an issue](https://github.com/KlausAgerskov/area_extract_snapshot/issues)
+Area Extract Snapshot · QGIS plugin · GNU GPL v3 · [Report an issue](https://github.com/KlausAgerskov/area_extract_snapshot/issues)

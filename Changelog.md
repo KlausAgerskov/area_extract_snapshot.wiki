@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.2
+
+Fix: features that only touch the clip area (shared edge or corner) were counted as write errors. Features that cannot be clipped or written, and layers that cannot be created, now mark the export as INCOMPLETE (INCOMPLETE_EXPORT.txt is kept). Help explains that unticked fields are remembered, so new source fields are exported. License: GPLv3.
+
+## 0.7.1
+
+Change Experimental status from True to False
+
 ## 0.7.0
 
 Dates use month abbreviations (2026-dec-21) in folder names, export_info.txt and markers to avoid day/month mix-ups. New Help button and menu entry showing the user guide inside QGIS.

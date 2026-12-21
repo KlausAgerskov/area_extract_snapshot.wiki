@@ -28,12 +28,25 @@ The alias is shown in brackets after the field name.
 Tick **Never export fields that are hidden in the attribute form** to leave
 out every hidden field of every layer, whatever is ticked in the field list.
 
-## A fixed list of approved fields
+## How the choice is remembered
 
-The field choice is stored **on the layer, in the QGIS project (.qgz)**. Save
-the project and the choice is there next time – also for colleagues who open
-the same project. A shared project for external deliveries can therefore carry
-a fixed list of approved export fields.
+The plugin remembers the fields you **untick** – an exclusion list – not the
+fields you keep. The list is stored **on the layer, in the QGIS project
+(.qgz)**: save the project and the choice is there next time, also for
+colleagues who open the same project.
+
+> **New fields are exported automatically.** If a field is added to the source
+> layer later – for example a new column in PostGIS or an ArcGIS service – it is
+> not on the exclusion list and will be included in the next export.
+
+For external deliveries:
+
+- Check the field list for each layer before you export, especially if the
+  source may have changed since last time.
+- Check the exported fields in `export_info.txt` afterwards.
+- Use **Never export fields that are hidden in the attribute form** as an
+  extra safeguard: hide sensitive fields in the form, and they are left out
+  even if the field choice was never updated.
 
 ## Documentation
 

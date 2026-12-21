@@ -39,6 +39,7 @@ when all layers, styles and `export_info.txt` have been written.
 
 - was cancelled,
 - failed (the error is written in the file),
+- is missing features that could not be clipped or written,
 - is missing features because a web service failed
   (see [Web service layers](Web-Service-Layers)), or
 - was interrupted because QGIS was closed.
@@ -49,6 +50,8 @@ Run the export again.
 
 - Each layer keeps its own CRS.
 - Clipped line and polygon layers are written as multi-geometries.
+- Features that only touch the clip area (a shared edge or corner) are not
+  exported – they have no part inside the area. This is not an error.
 - Curved geometries (e.g. *MultiSurface* in a *MultiPolygon* layer, common in
   data from ArcGIS / SQL Server) are converted to the layer's type, so strict
   formats such as FlatGeobuf accept every feature.

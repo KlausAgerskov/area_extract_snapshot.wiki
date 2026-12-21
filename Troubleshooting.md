@@ -12,9 +12,20 @@ updated automatically while the dialog is open.
 The export is not complete. Open the file to see why and run the export again.
 See [Output and files](Output-and-Files#incomplete_exporttxt).
 
-### The message says features could not be written
-See the *Warnings / errors* section in `export_info.txt` and the log panel
-(*View ▸ Panels ▸ Log Messages*, tab *Area Extract Snapshot*).
+### The message says INCOMPLETE export
+Data is missing – features could not be clipped or written, a layer could not
+be created, or a web service failed. See the *INCOMPLETE* section in
+`export_info.txt` and the log panel (*View ▸ Panels ▸ Log Messages*, tab
+*Area Extract Snapshot*). Run the export again.
+
+### A new field turned up in the export
+The plugin remembers the fields you untick, so new fields in the source are
+exported automatically. See [Choosing fields](Choosing-Fields#how-the-choice-is-remembered).
+
+### A polygon next to the area is missing
+Features that only touch the clip area (shared edge or corner) have no part
+inside it and are not exported. Use a small buffer if you want neighbouring
+features included.
 
 ### Web layers have fewer features than expected
 See [Web service layers](Web-Service-Layers).
